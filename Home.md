@@ -1,7 +1,5 @@
 Welcome to the Arduino-harpsi-gourd wiki!
 
-![](https://flic.kr/p/MPvBaQ)
-
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/78406700@N03/30073706430/in/dateposted-public/" title="20161016_171406"><img src="https://c7.staticflickr.com/6/5775/30073706430_66cc1ce3af_z.jpg" width="640" height="480" alt="20161016_171406"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 Build your own Harpsi-Gourd to play just like Lurch of the Addams Family, trading the over-rated touch sensitive banana for the season appropriate Pumpkins, that generate musical notes.
