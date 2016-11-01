@@ -11,3 +11,5 @@ The provided Arduino sketch plays assigned MIDI notes for each Pumpkin. When lef
 While only 15 keys are physically implemented 24 keys are logically implemented, allowing the immediate use of additional keys. The same design and code can accommodate a total of 48 keys if desired. Almost a whole piano. Which would be a lot of pumpkins.
 
 The project has a modest difficulty level as it was created with readily purchased components that require only a little soldering and crafting. (shout out to Hot Glue). I personally would rate it 2.5 out of 5 as it does have some soldering.
+
+Full build instructions at http://www.instructables.com/id/Arudino-Harpsi-Gourd/
